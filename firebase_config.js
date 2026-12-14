@@ -23,7 +23,7 @@ const firebaseConfig = {
 export const R2_PUBLIC_URL = "https://pub-163c450fab9f4e498db7ded230905aea.r2.dev";
 
 // 2. URL Cloudflare Worker untuk muat naik & padam PDF (tanpa slash '/' di hujung), cth: "https://r2-upload.akaunanda.workers.dev"
-export const R2_WORKER_URL = "https://582f56f4b43ffae6cd39f32868762050.r2.cloudflarestorage.com";
+export const R2_WORKER_URL = "https://ockedinspm27-r2-api.rfnsyhmi.workers.dev";
 
 // =========================================================================
 // INISIALISASI FIREBASE (JANGAN UBAH BAHAGIAN INI)
